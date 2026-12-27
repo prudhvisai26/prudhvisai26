@@ -21,7 +21,7 @@
 
 - 💬 Ask me about **DSA, Python, React, Javascript**
 
-- 📫 How to reach me **dasariprudhvisai26@gmail.com**
+- 📫 How to reach me **prudhvisairaj18@gmail.com**
 
 - 📄 Know about my experiences [https://drive.google.com/file/d/1HHhpB0MQRLQa3RsqA9pFvRae_nwU1Xca/view?usp=sharing](https://drive.google.com/file/d/1HHhpB0MQRLQa3RsqA9pFvRae_nwU1Xca/view?usp=sharing)
 
