@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 1000 180" width="1000" height="180"
+     role="img" aria-label="Let's build something together">
+
+  <defs>
+
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#11152D"/>
+      <stop offset="1" stop-color="#0D2935"/>
+    </linearGradient>
+
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8B5CF6"/>
+      <stop offset=".5" stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#2DD4BF"/>
+    </linearGradient>
+
+    <clipPath id="frame">
+      <rect width="1000" height="180" rx="18"/>
+    </clipPath>
+
+    <style>
+      text {
+        font-family:Arial,Helvetica,sans-serif;
+      }
+
+      .flow {
+        stroke-dasharray:8 12;
+        animation:flow 14s linear infinite;
+      }
+
+      .star {
+        animation:star 4s ease-in-out infinite;
+      }
+
+      @keyframes flow {
+        to { stroke-dashoffset:-200; }
+      }
+
+      @keyframes star {
+        0%,100% { opacity:.25; }
+        50% { opacity:1; }
+      }
+
+      @media (prefers-reduced-motion:reduce) {
+        * { animation:none !important; }
+      }
+    </style>
+
+  </defs>
+
+  <g clip-path="url(#frame)">
+
+    <rect width="1000" height="180" fill="url(#bg)"/>
+
+    <g fill="#C4B5FD" class="star">
+      <circle cx="55" cy="35" r="2"/>
+      <circle cx="135" cy="73" r="1.5"/>
+      <circle cx="219" cy="23" r="2"/>
+      <circle cx="785" cy="36" r="1.5"/>
+      <circle cx="875" cy="81" r="2"/>
+      <circle cx="945" cy="24" r="2"/>
+    </g>
+
+    <text x="500" y="64" text-anchor="middle"
+          font-size="32" font-weight="700"
+          fill="#F1F5F9">
+      Let's build something together.
+    </text>
+
+    <text x="500" y="97" text-anchor="middle"
+          font-size="17" fill="#A5B4FC">
+      Software engineering · Full Stack Engineer · Distributed systems · Artificial intelligence
+    </text>
+
+    <path d="M0 145Q125 105 250 145T500 145T750 145T1000 145V180H0Z"
+          fill="url(#wave)" opacity=".12"/>
+
+    <path d="M0 158Q125 118 250 158T500 158T750 158T1000 158V180H0Z"
+          fill="url(#wave)" opacity=".15"/>
+
+    <path class="flow"
+          d="M0 145Q125 105 250 145T500 145T750 145T1000 145"
+          fill="none" stroke="url(#wave)" stroke-width="2"/>
+
+    <rect y="177" width="1000" height="3"
+          fill="url(#wave)"/>
+
+  </g>
+
+</svg>
