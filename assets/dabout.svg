@@ -1,42 +1,104 @@
 <svg xmlns="http://www.w3.org/2000/svg"
-     viewBox="0 0 1000 345" width="1000" height="345"
-     role="img" aria-label="About Prudhvi Sai Raj Dasari">
+     viewBox="0 0 1000 390"
+     width="1000"
+     height="390"
+     role="img"
+     aria-label="Prudhvi Sai Raj Dasari Developer Profile">
 
   <defs>
+
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#101827"/>
-      <stop offset="1" stop-color="#111526"/>
+      <stop offset="0%" stop-color="#101827"/>
+      <stop offset="100%" stop-color="#111526"/>
+    </linearGradient>
+
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#A78BFA"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#2DD4BF"/>
     </linearGradient>
 
     <style>
+
       text {
         font-family: "Courier New", monospace;
         font-size: 18px;
       }
 
-      .key { fill:#C4B5FD; }
-      .value { fill:#67E8F9; }
-      .muted { fill:#94A3B8; }
-      .white { fill:#E2E8F0; }
+      .key {
+        fill: #C4B5FD;
+      }
+
+      .value {
+        fill: #67E8F9;
+      }
+
+      .muted {
+        fill: #94A3B8;
+      }
+
+      .white {
+        fill: #E2E8F0;
+      }
+
+      .green {
+        fill: #34D399;
+      }
+
+      .purple {
+        fill: #C4B5FD;
+      }
+
+      .yellow {
+        fill: #FBBF24;
+      }
 
       .cursor {
         animation: blink 1.2s step-end infinite;
       }
 
+      .status {
+        animation: pulse 2.5s ease-in-out infinite;
+      }
+
       @keyframes blink {
-        0%,49% { opacity:1; }
-        50%,100% { opacity:0; }
+        0%, 49% {
+          opacity: 1;
+        }
+        50%, 100% {
+          opacity: 0;
+        }
+      }
+
+      @keyframes pulse {
+        0%, 100% {
+          opacity: .4;
+        }
+        50% {
+          opacity: 1;
+        }
       }
 
       @media (prefers-reduced-motion: reduce) {
-        .cursor { animation:none; }
+        * {
+          animation: none !important;
+        }
       }
+
     </style>
+
   </defs>
 
-  <rect x="1" y="1" width="998" height="343"
-        rx="18" fill="url(#bg)"
-        stroke="#303B56" stroke-width="2"/>
+  <!-- Terminal Background -->
+
+  <rect x="1" y="1"
+        width="998" height="388"
+        rx="18"
+        fill="url(#bg)"
+        stroke="#303B56"
+        stroke-width="2"/>
+
+  <!-- Terminal Header -->
 
   <path d="M19 2H981Q998 2 998 19V48H2V19Q2 2 19 2Z"
         fill="#1B2437"/>
@@ -45,43 +107,112 @@
   <circle cx="52" cy="25" r="7" fill="#FBBF24"/>
   <circle cx="76" cy="25" r="7" fill="#34D399"/>
 
-  <text x="500" y="31" text-anchor="middle"
-        class="muted" style="font-size:15px">
+  <text x="500" y="31"
+        text-anchor="middle"
+        class="muted"
+        style="font-size:15px">
     prudhvi@developer ~ profile.json
   </text>
 
-  <text x="33" y="87" fill="#34D399">
-    ❯
+  <!-- Availability Status -->
+
+  <circle cx="816" cy="25" r="5"
+          fill="#34D399"
+          class="status"/>
+
+  <text x="831" y="30"
+        class="green"
+        style="font-size:13px">
+    Open to Work
   </text>
+
+  <!-- Terminal Command -->
+
+  <text x="33" y="87" class="green">❯</text>
 
   <text x="58" y="87" class="white">
     cat profile.json
   </text>
 
+  <!-- JSON Profile -->
+
   <text x="35" y="123" class="white">{</text>
 
-  <g>
-    <text x="65" y="155" class="key">"name"</text>
-    <text x="280" y="155" class="value">: "Prudhvi Sai Raj Dasari",</text>
+  <text x="65" y="155" class="key">
+    "name"
+  </text>
 
-    <text x="65" y="185" class="key">"location"</text>
-    <text x="280" y="185" class="value">: "San Jose, California",</text>
+  <text x="275" y="155" class="value">
+    : "Prudhvi Sai Raj Dasari",
+  </text>
 
-    <text x="65" y="215" class="key">"education"</text>
-    <text x="280" y="215" class="value">: "MS Computer Science · San José State University",</text>
+  <text x="65" y="185" class="key">
+    "location"
+  </text>
 
-    <text x="65" y="245" class="key">"building"</text>
-    <text x="280" y="245" class="value">: "CanopySpan Guard",</text>
+  <text x="275" y="185" class="value">
+    : "San Jose, California",
+  </text>
 
-    <text x="65" y="275" class="key">"interests"</text>
-    <text x="280" y="275" class="value">: ["Distributed Systems", "AI Agents", "Developer Tools"]</text>
-  </g>
+  <text x="65" y="215" class="key">
+    "education"
+  </text>
 
-  <text x="35" y="305" class="white">}</text>
+  <text x="275" y="215" class="value">
+    : "MS Computer Science · San José State University",
+  </text>
 
-  <text x="35" y="329" fill="#34D399">❯</text>
+  <text x="65" y="245" class="key">
+    "building"
+  </text>
 
-  <rect class="cursor" x="60" y="313"
-        width="10" height="19" fill="#A78BFA"/>
+  <text x="275" y="245" class="value">
+    : "CanopySpan Guard",
+  </text>
+
+  <text x="65" y="275" class="key">
+    "interestedIn"
+  </text>
+
+  <text x="275" y="275" class="white">: [</text>
+
+  <text x="310" y="275" class="green">
+    "Full Stack Engineer",
+  </text>
+
+  <text x="555" y="275" class="yellow">
+    "SDE",
+  </text>
+
+  <text x="650" y="275" class="purple">
+    "AI Engineer"
+  </text>
+
+  <text x="803" y="275" class="white">],</text>
+
+  <text x="65" y="305" class="key">
+    "relocation"
+  </text>
+
+  <text x="275" y="305" class="green">
+    : "Anywhere in the United States"
+  </text>
+
+  <text x="35" y="335" class="white">}</text>
+
+  <!-- Animated Terminal Cursor -->
+
+  <text x="35" y="365" class="green">❯</text>
+
+  <rect class="cursor"
+        x="60" y="349"
+        width="10" height="19"
+        fill="#A78BFA"/>
+
+  <!-- Gradient Bottom Border -->
+
+  <rect x="20" y="386"
+        width="960" height="3"
+        rx="2" fill="url(#accent)"/>
 
 </svg>
