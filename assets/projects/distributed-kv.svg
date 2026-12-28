@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 1000 250" width="1000" height="250"
+     role="img" aria-label="Distributed Key-Value Store project">
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0D2133"/>
+      <stop offset="1" stop-color="#101827"/>
+    </linearGradient>
+
+    <style>
+      text { font-family:Arial,Helvetica,sans-serif; }
+
+      .mono {
+        font-family:"Courier New",monospace;
+      }
+
+      .replication {
+        animation:replicate 4s linear infinite;
+        stroke-dasharray:6 8;
+      }
+
+      .leader {
+        animation:leader 3s ease-in-out infinite;
+      }
+
+      @keyframes replicate {
+        to { stroke-dashoffset:-140; }
+      }
+
+      @keyframes leader {
+        0%,100% { opacity:.2; }
+        50% { opacity:.8; }
+      }
+
+      @media (prefers-reduced-motion:reduce) {
+        * { animation:none !important; }
+      }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="998" height="248"
+        rx="18" fill="url(#bg)" stroke="#20506C"/>
+
+  <rect x="1" y="25" width="5" height="200"
+        rx="3" fill="#38BDF8"/>
+
+  <text x="33" y="38" fill="#38BDF8"
+        font-size="13" class="mono" letter-spacing="2">
+    02 / DISTRIBUTED SYSTEMS
+  </text>
+
+  <text x="32" y="82" fill="#F1F5F9"
+        font-weight="700" font-size="31">
+    Distributed Key-Value Store
+  </text>
+
+  <text x="34" y="119" font-size="17" fill="#CBD5E1">
+    Fault-tolerant storage with replicated writes,
+  </text>
+
+  <text x="34" y="145" font-size="17" fill="#CBD5E1">
+    leader election, persistent logs and crash recovery.
+  </text>
+
+  <g font-size="14" font-weight="600">
+    <rect x="33" y="173" width="55" height="28"
+          rx="7" fill="#11364A"/>
+    <text x="60" y="192" text-anchor="middle"
+          fill="#67E8F9">Go</text>
+
+    <rect x="96" y="173" width="75" height="28"
+          rx="7" fill="#153D37"/>
+    <text x="133" y="192" text-anchor="middle"
+          fill="#5EEAD4">gRPC</text>
+
+    <rect x="179" y="173" width="65" height="28"
+          rx="7" fill="#302451"/>
+    <text x="211" y="192" text-anchor="middle"
+          fill="#C4B5FD">Raft</text>
+
+    <rect x="252" y="173" width="148" height="28"
+          rx="7" fill="#172E54"/>
+    <text x="326" y="192" text-anchor="middle"
+          fill="#93C5FD">Log Replication</text>
+  </g>
+
+  <text x="34" y="229" font-size="14"
+        class="mono" fill="#7DD3FC">
+    VIEW SOURCE CODE ↗
+  </text>
+
+  <!-- Distributed architecture -->
+  <rect x="615" y="23" width="358" height="204"
+        rx="14" fill="#0B1120" stroke="#28344C"/>
+
+  <text x="636" y="47" class="mono"
+        font-size="12" fill="#64748B">
+    RAFT REPLICATION
+  </text>
+
+  <g fill="none" stroke-width="2">
+
+    <path d="M794 88L695 163"
+          stroke="#38BDF8" class="replication"/>
+
+    <path d="M794 88L893 163"
+          stroke="#38BDF8" class="replication"/>
+
+    <path d="M695 163H893"
+          stroke="#334155" stroke-dasharray="4 7"/>
+
+  </g>
+
+  <!-- Leader -->
+  <circle class="leader" cx="794" cy="87" r="39"
+          fill="none" stroke="#38BDF8"/>
+
+  <circle cx="794" cy="87" r="29"
+          fill="#10344A" stroke="#38BDF8"
+          stroke-width="2"/>
+
+  <g fill="#7DD3FC">
+    <rect x="781" y="74" width="26" height="6" rx="2"/>
+    <rect x="781" y="84" width="26" height="6" rx="2"/>
+    <rect x="781" y="94" width="26" height="6" rx="2"/>
+  </g>
+
+  <text x="839" y="91" font-size="13"
+        class="mono" fill="#7DD3FC">Leader</text>
+
+  <!-- Followers -->
+  <g fill="#132B32" stroke="#2DD4BF"
+     stroke-width="1.5">
+    <circle cx="695" cy="163" r="26"/>
+    <circle cx="893" cy="163" r="26"/>
+  </g>
+
+  <g fill="#5EEAD4">
+    <rect x="684" y="152" width="22" height="5" rx="2"/>
+    <rect x="684" y="161" width="22" height="5" rx="2"/>
+    <rect x="684" y="170" width="22" height="5" rx="2"/>
+
+    <rect x="882" y="152" width="22" height="5" rx="2"/>
+    <rect x="882" y="161" width="22" height="5" rx="2"/>
+    <rect x="882" y="170" width="22" height="5" rx="2"/>
+  </g>
+
+  <g fill="#94A3B8" font-size="12"
+     text-anchor="middle" class="mono">
+    <text x="695" y="209">Follower 01</text>
+    <text x="893" y="209">Follower 02</text>
+  </g>
+
+</svg>
