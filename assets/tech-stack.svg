@@ -1,0 +1,214 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 1000 460" width="1000" height="460"
+     role="img" aria-label="Technical skills">
+
+  <defs>
+    <style>
+      text {
+        font-family:Arial,Helvetica,sans-serif;
+      }
+
+      .heading {
+        font-size:20px;
+        font-weight:700;
+      }
+
+      .tech {
+        fill:#CBD5E1;
+        font-size:17px;
+      }
+
+      .icon {
+        font-family:"Courier New",monospace;
+        font-size:19px;
+        font-weight:700;
+      }
+
+      .indicator {
+        animation:pulse 4s ease-in-out infinite;
+      }
+
+      @keyframes pulse {
+        0%,100% { opacity:.4; }
+        50% { opacity:1; }
+      }
+
+      @media (prefers-reduced-motion:reduce) {
+        * { animation:none !important; }
+      }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="998" height="458"
+        rx="18" fill="#0D1525" stroke="#26344B"/>
+
+  <!-- Languages -->
+  <g transform="translate(20 20)">
+
+    <rect width="470" height="130" rx="14"
+          fill="#151D31" stroke="#403361"/>
+
+    <rect x="17" y="16" width="38" height="34"
+          rx="9" fill="#302451"/>
+
+    <text x="36" y="39" class="icon"
+          fill="#C4B5FD" text-anchor="middle">&lt;/&gt;</text>
+
+    <text x="68" y="40" class="heading"
+          fill="#C4B5FD">Languages</text>
+
+    <circle class="indicator" cx="443" cy="32"
+            r="4" fill="#A78BFA"/>
+
+    <text x="20" y="80" class="tech">
+      Java · Go · Python · TypeScript
+    </text>
+
+    <text x="20" y="107" class="tech">
+      JavaScript · SQL · C#
+    </text>
+
+  </g>
+
+  <!-- Frontend -->
+  <g transform="translate(510 20)">
+
+    <rect width="470" height="130" rx="14"
+          fill="#151D31" stroke="#20455F"/>
+
+    <rect x="17" y="16" width="38" height="34"
+          rx="9" fill="#12354A"/>
+
+    <text x="36" y="39" class="icon"
+          fill="#7DD3FC" text-anchor="middle">UI</text>
+
+    <text x="68" y="40" class="heading"
+          fill="#7DD3FC">Frontend</text>
+
+    <circle class="indicator" cx="443" cy="32"
+            r="4" fill="#38BDF8"/>
+
+    <text x="20" y="80" class="tech">
+      React · Next.js · Redux Toolkit
+    </text>
+
+    <text x="20" y="107" class="tech">
+      Tailwind CSS · SCSS · Apollo Client
+    </text>
+
+  </g>
+
+  <!-- Backend -->
+  <g transform="translate(20 165)">
+
+    <rect width="470" height="130" rx="14"
+          fill="#151D31" stroke="#17564F"/>
+
+    <rect x="17" y="16" width="38" height="34"
+          rx="9" fill="#153D37"/>
+
+    <text x="36" y="39" class="icon"
+          fill="#5EEAD4" text-anchor="middle">{ }</text>
+
+    <text x="68" y="40" class="heading"
+          fill="#5EEAD4">Backend &amp; Systems</text>
+
+    <circle class="indicator" cx="443" cy="32"
+            r="4" fill="#2DD4BF"/>
+
+    <text x="20" y="80" class="tech">
+      Spring Boot · REST APIs · GraphQL
+    </text>
+
+    <text x="20" y="107" class="tech">
+      PostgreSQL · Kafka · gRPC
+    </text>
+
+  </g>
+
+  <!-- AI -->
+  <g transform="translate(510 165)">
+
+    <rect width="470" height="130" rx="14"
+          fill="#151D31" stroke="#57304E"/>
+
+    <rect x="17" y="16" width="38" height="34"
+          rx="9" fill="#402238"/>
+
+    <text x="36" y="39" class="icon"
+          fill="#F9A8D4" text-anchor="middle">AI</text>
+
+    <text x="68" y="40" class="heading"
+          fill="#F9A8D4">AI &amp; Machine Learning</text>
+
+    <circle class="indicator" cx="443" cy="32"
+            r="4" fill="#F472B6"/>
+
+    <text x="20" y="80" class="tech">
+      AI Agents · LLMs · MCP
+    </text>
+
+    <text x="20" y="107" class="tech">
+      Scikit-learn · XGBoost · SHAP
+    </text>
+
+  </g>
+
+  <!-- DevOps -->
+  <g transform="translate(20 310)">
+
+    <rect width="470" height="130" rx="14"
+          fill="#151D31" stroke="#554127"/>
+
+    <rect x="17" y="16" width="38" height="34"
+          rx="9" fill="#40301B"/>
+
+    <text x="36" y="39" class="icon"
+          fill="#FCD34D" text-anchor="middle">~</text>
+
+    <text x="68" y="40" class="heading"
+          fill="#FCD34D">Cloud &amp; DevOps</text>
+
+    <circle class="indicator" cx="443" cy="32"
+            r="4" fill="#FBBF24"/>
+
+    <text x="20" y="80" class="tech">
+      AWS · Docker · Kubernetes
+    </text>
+
+    <text x="20" y="107" class="tech">
+      Jenkins · GitHub Actions · CI/CD
+    </text>
+
+  </g>
+
+  <!-- Testing -->
+  <g transform="translate(510 310)">
+
+    <rect width="470" height="130" rx="14"
+          fill="#151D31" stroke="#354773"/>
+
+    <rect x="17" y="16" width="38" height="34"
+          rx="9" fill="#202D55"/>
+
+    <path d="M27 33L34 40L46 26"
+          fill="none" stroke="#A5B4FC"
+          stroke-width="3" stroke-linecap="round"/>
+
+    <text x="68" y="40" class="heading"
+          fill="#A5B4FC">Testing &amp; Tools</text>
+
+    <circle class="indicator" cx="443" cy="32"
+            r="4" fill="#818CF8"/>
+
+    <text x="20" y="80" class="tech">
+      JUnit · Mockito · Jest · Playwright
+    </text>
+
+    <text x="20" y="107" class="tech">
+      Git · GitHub · Postman
+    </text>
+
+  </g>
+
+</svg>
