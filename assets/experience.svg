@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 1000 390" width="1000" height="390"
+     role="img" aria-label="Professional and academic journey">
+
+  <defs>
+
+    <linearGradient id="line" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#A78BFA"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#2DD4BF"/>
+    </linearGradient>
+
+    <style>
+      text {
+        font-family: Arial, Helvetica, sans-serif;
+      }
+
+      .company {
+        font-size:23px;
+        font-weight:700;
+        fill:#F1F5F9;
+      }
+
+      .role {
+        font-size:17px;
+        fill:#CBD5E1;
+      }
+
+      .description {
+        font-size:15px;
+        fill:#94A3B8;
+      }
+
+      .date {
+        font-family:"Courier New", monospace;
+        font-size:15px;
+        font-weight:600;
+      }
+
+      .pulse {
+        animation:pulse 3s infinite;
+      }
+
+      @keyframes pulse {
+        0%,100% { opacity:.2; }
+        50% { opacity:.7; }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .pulse { animation:none; }
+      }
+    </style>
+
+  </defs>
+
+  <rect x="1" y="1" width="998" height="388"
+        rx="20" fill="#0D1525" stroke="#26344B"/>
+
+  <!-- Journey line -->
+  <rect x="54" y="62" width="3" height="262"
+        rx="2" fill="url(#line)"/>
+
+  <!-- Sonatus -->
+  <circle cx="55.5" cy="67" r="19"
+          fill="#A78BFA" opacity=".15"/>
+
+  <circle class="pulse" cx="55.5" cy="67"
+          r="15" fill="none" stroke="#A78BFA"/>
+
+  <circle cx="55.5" cy="67" r="7" fill="#A78BFA"/>
+
+  <rect x="94" y="22" width="878" height="104"
+        rx="13" fill="#151D31" stroke="#312E56"/>
+
+  <rect x="94" y="39" width="4" height="69"
+        rx="2" fill="#A78BFA"/>
+
+  <text x="119" y="53" class="company">Sonatus</text>
+
+  <text x="947" y="52" text-anchor="end"
+        class="date" fill="#C4B5FD">
+    JUN 2026 — DEC 2026
+  </text>
+
+  <text x="119" y="81" class="role">
+    Software Engineer (Contract) · San Jose, CA
+  </text>
+
+  <text x="119" y="107" class="description">
+    Connected vehicle configuration, real-time diagnostics and AI-assisted validation.
+  </text>
+
+  <!-- Education -->
+  <circle cx="55.5" cy="194" r="19"
+          fill="#38BDF8" opacity=".15"/>
+
+  <circle cx="55.5" cy="194" r="7" fill="#38BDF8"/>
+
+  <rect x="94" y="143" width="878" height="104"
+        rx="13" fill="#151D31" stroke="#1E4055"/>
+
+  <rect x="94" y="160" width="4" height="69"
+        rx="2" fill="#38BDF8"/>
+
+  <text x="119" y="174" class="company">
+    San José State University
+  </text>
+
+  <text x="947" y="173" text-anchor="end"
+        class="date" fill="#7DD3FC">
+    MAY 2026
+  </text>
+
+  <text x="119" y="202" class="role">
+    Master of Science in Computer Science
+  </text>
+
+  <text x="119" y="228" class="description">
+    Graduate studies in computer science · San Jose, California
+  </text>
+
+  <!-- Accolite -->
+  <circle cx="55.5" cy="319" r="19"
+          fill="#2DD4BF" opacity=".15"/>
+
+  <circle cx="55.5" cy="319" r="7" fill="#2DD4BF"/>
+
+  <rect x="94" y="264" width="878" height="104"
+        rx="13" fill="#151D31" stroke="#164E49"/>
+
+  <rect x="94" y="281" width="4" height="69"
+        rx="2" fill="#2DD4BF"/>
+
+  <text x="119" y="295" class="company">
+    Accolite Digital
+  </text>
+
+  <text x="947" y="294" text-anchor="end"
+        class="date" fill="#5EEAD4">
+    JAN 2022 — JUN 2024
+  </text>
+
+  <text x="119" y="323" class="role">
+    Software Engineer · Bengaluru, India
+  </text>
+
+  <text x="119" y="349" class="description">
+    Financial transaction services, backend APIs, reconciliation and cloud deployments.
+  </text>
+
+</svg>
