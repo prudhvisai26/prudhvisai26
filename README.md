@@ -57,7 +57,7 @@ I'm **Prudhvi**, a Software Engineer based in San Jose, California.
 
 I build distributed backend services, full-stack applications, and developer tools. I'm particularly interested in how software systems behave when dependencies change, services fail, or workloads grow.
 
-<img src="./assets/dabout.svg" width="100%" alt="Prudhvi's developer profile"/>
+<img src="./assets/about.svg" width="100%" alt="Prudhvi's developer profile"/>
 
 <br/>
 
