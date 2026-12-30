@@ -365,20 +365,20 @@
     6,
     13,
     1,
-    3
+    6
   ],
   "current": 13,
   "best": 13,
   "active": 36,
   "username": "prudhvisai26",
   "metrics": {
-    "Solved": 399,
+    "Solved": 402,
     "Active Days": 36,
     "Global Rank": "#340,843"
   },
   "bars": {
     "Easy": 164,
-    "Medium": 202,
+    "Medium": 205,
     "Hard": 33
   }
 }
