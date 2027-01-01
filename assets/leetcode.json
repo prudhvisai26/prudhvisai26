@@ -1,7 +1,6 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "days": [
-    0,
     0,
     0,
     0,
@@ -365,20 +364,21 @@
     13,
     1,
     6,
-    8
+    8,
+    2
   ],
-  "current": 14,
-  "best": 14,
-  "active": 37,
+  "current": 15,
+  "best": 15,
+  "active": 38,
   "username": "prudhvisai26",
   "metrics": {
-    "Solved": 407,
-    "Active Days": 37,
+    "Solved": 408,
+    "Active Days": 38,
     "Global Rank": "#328,872"
   },
   "bars": {
     "Easy": 166,
-    "Medium": 207,
+    "Medium": 208,
     "Hard": 34
   }
 }
